@@ -442,3 +442,21 @@ struct FollowSection: View {
         }
     }
 }
+
+/// The team that maintains this branded fork, with a link to its source.
+struct TeamBuildSection: View {
+    var body: some View {
+        Section {
+            Link(destination: AppLinks.sourceRepository) {
+                OutsideLinkLabel {
+                    Text("Source Code on GitHub")
+                        .foregroundStyle(Color.primary)
+                } icon: {
+                    Image(systemName: "chevron.left.forwardslash.chevron.right")
+                }
+            }
+        } header: {
+            Text("Custom build for Synterox Solutions Limited")
+        }
+    }
+}

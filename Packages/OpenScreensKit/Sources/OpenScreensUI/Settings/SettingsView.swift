@@ -78,7 +78,7 @@ public struct SettingsView: View {
                     link("Privacy & Backup", "hand.raised") { PrivacySettingsPane() }
                     link("About", "info.circle") { AboutPane() }
                 }
-                FollowSection()
+                TeamBuildSection()
             }
             .navigationTitle("Settings")
         }
