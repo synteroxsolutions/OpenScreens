@@ -64,15 +64,9 @@ public struct SettingsView: View {
         #else
         NavigationStack {
             List {
-                StarSection()
                 Section {
                     link("General", "gearshape") { GeneralSettingsPane() }
                     link("Connection Defaults", "slider.horizontal.3") { DefaultConnectionPane() }
-                    link("Shortcuts", "command") { ShortcutsSettingsPane() }
-                }
-                Section {
-                    link("Tailscale", "point.3.connected.trianglepath.dotted") { TailscaleSettingsPane() }
-                    link("SSH Keys", "key") { SSHKeysSettingsPane() }
                 }
                 Section {
                     link("Privacy & Backup", "hand.raised") { PrivacySettingsPane() }

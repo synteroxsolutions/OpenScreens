@@ -456,7 +456,7 @@ struct TeamBuildSection: View {
                 }
             }
         } header: {
-            Text("Custom build for Synterox Solutions Limited")
+            Text("Synterox Solutions Limited Development")
         }
     }
 }
