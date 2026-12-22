@@ -627,6 +627,9 @@ struct AboutPane: View {
                     Text(version)
                         .font(.callout)
                         .foregroundStyle(.secondary)
+                    Text("Custom build for Synterox Solutions Limited")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
                     Text("Free and open-source remote desktop for Mac, iPhone and iPad.")
                         .font(.callout)
                         .foregroundStyle(.secondary)
@@ -644,7 +647,10 @@ struct AboutPane: View {
             #endif
 
             Section {
-                outsideLink("Source Code on GitHub", "chevron.left.forwardslash.chevron.right", AppLinks.repository)
+                outsideLink(
+                    "Source Code on GitHub",
+                    "chevron.left.forwardslash.chevron.right",
+                    AppLinks.sourceRepository)
                 outsideLink("Report a Problem", "ladybug", AppLinks.issues)
                 outsideLink("Release Notes", "sparkles", AppLinks.releases)
             }

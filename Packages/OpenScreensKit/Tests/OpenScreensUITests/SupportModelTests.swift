@@ -168,7 +168,8 @@ import Testing
 @Suite struct AppLinksTests {
     @Test func everyLinkIsASecureAddressWithNothingTackedOn() throws {
         let links: [URL] = [
-            AppLinks.repository, AppLinks.issues, AppLinks.documentation, AppLinks.releases,
+            AppLinks.repository, AppLinks.sourceRepository, AppLinks.issues,
+            AppLinks.documentation, AppLinks.releases,
             AppLinks.latestRelease, AppLinks.tailscaleKeys, AppLinks.developerOnGitHub,
             AppLinks.developerOnX, AppLinks.developerOnLinkedIn,
         ]
@@ -182,6 +183,13 @@ import Testing
             // toolkit reads the same address.
             #expect(link.absoluteString.allSatisfy { $0.isASCII }, "\(link)")
         }
+    }
+
+    @Test func customBuildSourceLinksToTeamForkWhileMaintenanceLinksStayUpstream() {
+        #expect(AppLinks.sourceRepository.absoluteString == "https://github.com/synteroxsolutions/OpenScreens")
+        #expect(AppLinks.issues.absoluteString == "https://github.com/burakgon/OpenScreens/issues")
+        #expect(AppLinks.releases.absoluteString == "https://github.com/burakgon/OpenScreens/releases")
+        #expect(AppLinks.latestRelease.absoluteString == "https://github.com/burakgon/OpenScreens/releases/latest")
     }
 
     @Test func thePlacesToFollowGoWhereTheySay() {

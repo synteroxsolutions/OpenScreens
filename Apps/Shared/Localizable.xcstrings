@@ -1821,6 +1821,16 @@
         }
       }
     },
+    "Custom build for Synterox Solutions Limited" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synterox Solutions Limited 定制版本"
+          }
+        }
+      }
+    },
     "Decoder" : {
       "localizations" : {
         "zh-Hans" : {
